@@ -6286,5 +6286,21 @@
   "erstellt_am": "2026-12-17T09:09:07.108Z",
   "bild_url": null,
   "bild_urls": null
+ },
+ {
+  "name": "Hayman",
+  "kategorie": "Gin",
+  "groesse_ml": "50",
+  "alkohol_vol": "41,2",
+  "material": "Glas",
+  "hinzugefuegt": "2026",
+  "geschmack": null,
+  "destillerie": "Hayman Distillers",
+  "hergestellt_in": "England",
+  "notiz": "Aus selbstgemachten Adventskalender von Saba. Gekauft bei Amazon.",
+  "id": "1797614954470-6c0mj9io",
+  "erstellt_am": "2026-12-18T17:29:14.470Z",
+  "bild_url": null,
+  "bild_urls": null
  }
 ]
