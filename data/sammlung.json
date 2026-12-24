@@ -6446,5 +6446,21 @@
   "erstellt_am": "2026-12-24T21:19:47.006Z",
   "bild_url": null,
   "bild_urls": null
+ },
+ {
+  "name": "Pott",
+  "kategorie": "Rum",
+  "groesse_ml": "40",
+  "alkohol_vol": "40",
+  "material": "Glas",
+  "hinzugefuegt": "2026",
+  "geschmack": null,
+  "destillerie": "H.H. Pott Nfgr. Vertr.- Ges. mbH Rumhandelshaus",
+  "hergestellt_in": "Deutschland - Flensburg",
+  "notiz": "Geschenk von Beate zu Weihnachten",
+  "id": "1798147503741-f2q04kku",
+  "erstellt_am": "2026-12-24T21:25:03.741Z",
+  "bild_url": null,
+  "bild_urls": null
  }
 ]
