@@ -6462,5 +6462,21 @@
   "erstellt_am": "2026-12-24T21:25:03.741Z",
   "bild_url": null,
   "bild_urls": null
+ },
+ {
+  "name": "El Bart",
+  "kategorie": "Gin",
+  "groesse_ml": "50",
+  "alkohol_vol": "43",
+  "material": "Glas",
+  "hinzugefuegt": "2026",
+  "geschmack": null,
+  "destillerie": "Firestarter Business UG",
+  "hergestellt_in": "Deutschland - Coesfeld",
+  "notiz": "Aus selbstgemachten Adventskalender von Saba. Gekauft bei Amazon.",
+  "id": "1798148198704-dkq3kay4",
+  "erstellt_am": "2026-12-24T21:36:38.704Z",
+  "bild_url": null,
+  "bild_urls": null
  }
 ]
